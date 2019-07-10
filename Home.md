@@ -1,4 +1,4 @@
-该工程支持authtoken的nodejs服务端测试代码以及证书php服务端测试代码.
+该工程支持apns authtoken方式鉴权的 的nodejs服务端测试代码以及 apns证书鉴权php服务端测试代码.
 
 苹果推送支持authToken方式和证书配置方式
 1.authToken 方式AuthKey_9D85577L74.p8是authtoken,在appledeveloper里生成的p8文件,具体参见:https://www.jianshu.com/p/b700f0237b0e 和 https://www.jianshu.com/p/77e55126ca87
